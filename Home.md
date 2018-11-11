@@ -12,4 +12,6 @@
 
 5. [Existing users](https://github.com/vikramezhil/cordova-plugin-humanapi/wiki/5.-Existing-users)
 
-6. [Data format]()
+6. [API calls](https://github.com/vikramezhil/cordova-plugin-humanapi/wiki/6.-API-calls)
+
+7. [Data format](https://github.com/vikramezhil/cordova-plugin-humanapi/wiki/7.-Data-format)
