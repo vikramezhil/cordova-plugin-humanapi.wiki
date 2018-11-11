@@ -2,8 +2,14 @@
 
 ### Documentation Chapters
 
-* [Getting Started](https://github.com/vikramezhil/DroidSpeech/wiki/1.-Getting-Started)
+* [Installation](https://github.com/vikramezhil/cordova-plugin-humanapi/wiki/1.-Installation)
 
-* [How authentication works](https://github.com/vikramezhil/DroidSpeech/wiki/1.-Getting-Started)
+* [IOS Prerequisites](https://github.com/vikramezhil/cordova-plugin-humanapi/wiki/2.-IOS-Prerequisites)
 
-* [Data API](https://github.com/vikramezhil/DroidSpeech/wiki/1.-Getting-Started)
+* [Usage](https://github.com/vikramezhil/cordova-plugin-humanapi/wiki/3.-Usage)
+
+* [New users](https://github.com/vikramezhil/cordova-plugin-humanapi/wiki/4.-New-users)
+
+* [Existing users](https://github.com/vikramezhil/cordova-plugin-humanapi/wiki/5.-Existing-users)
+
+* [Data format] ()
